@@ -15,11 +15,11 @@ export default function CTASection() {
         <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white drop-shadow-lg">
           Your Table Awaits
           <br />
-          <span className="text-white">Authentic Japanese Cuisine</span>
+          <span className="text-white">Authentic Chinese Cuisine</span>
         </h2>
 
         <p className="text-lg md:text-xl mb-10 text-white max-w-2xl mx-auto leading-relaxed">
-          Reserve your seat today and savor the finest Japanese dishes, prepared
+          Reserve your seat today and savor the finest Chinese dishes, prepared
           fresh daily by our master chefs
         </p>
 

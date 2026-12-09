@@ -27,12 +27,12 @@ const FAQ_DATA = [
   {
     question: "Do you offer vegetarian or vegan options?",
     answer:
-      "Yes! We offer vegetarian and vegan options including vegetable tempura, edamame, vegetable sushi rolls, and traditional Japanese vegetable dishes like yasai itame.",
+      "Yes! We offer vegetarian and vegan options including vegetable tempura, edamame, vegetable sushi rolls, and traditional Chinese vegetable dishes like yasai itame.",
   },
   {
     question: "What makes HK Roast Dynasty special?",
     answer:
-      "HK Roast Dynasty stands out with our commitment to authentic Japanese flavors, premium ingredients sourced directly from Japan, and our master chefs trained in traditional Japanese culinary arts. Our name 'one spear' reflects our singular dedication to perfection.",
+      "HK Roast Dynasty stands out with our commitment to authentic Chinese flavors, premium ingredients sourced directly from Japan, and our master chefs trained in traditional Chinese culinary arts. Our name 'one spear' reflects our singular dedication to perfection.",
   },
   {
     question: "Do you take reservations?",

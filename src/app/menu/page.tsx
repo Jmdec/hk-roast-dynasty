@@ -219,7 +219,7 @@ export default function MenuPage() {
           <div className="inline-block mb-4">
             <div className="flex items-center gap-3 bg-white/5 backdrop-blur-sm px-6 py-3 rounded-full border border-white/10">
               <ChefHat className="h-5 w-5 text-[#737373] animate-pulse" />
-              <span className="text-[#737373] font-medium text-xs uppercase tracking-widest">Authentic Japanese Cuisine</span>
+              <span className="text-[#737373] font-medium text-xs uppercase tracking-widest">Authentic Chinese Cuisine</span>
             </div>
           </div>
           

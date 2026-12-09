@@ -19,7 +19,7 @@ export default function HomePreview() {
             </div>
 
             <h2 className="text-4xl lg:text-5xl font-semibold leading-tight text-neutral-900">
-              Authentic Japanese
+              Authentic Chinese
               <br />
               <span className="bg-gradient-to-r from-[#262626] to-[#292929] bg-clip-text text-transparent">
                 Culinary Art
@@ -34,7 +34,7 @@ export default function HomePreview() {
 
             <p className="text-base text-neutral-900 leading-relaxed">
               From delicate sashimi to perfectly grilled yakitori, every plate tells a story of craftsmanship and
-              dedication to the art of Japanese cuisine.
+              dedication to the art of Chinese cuisine.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -77,7 +77,7 @@ export default function HomePreview() {
               },
               {
                 title: "Warm Hospitality",
-                desc: "Traditional Japanese omotenashi service",
+                desc: "Traditional Chinese omotenashi service",
                 icon: "心",
               },
             ].map((card, idx) => (

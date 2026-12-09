@@ -9,43 +9,43 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://hkroastdynasty.com"),
   
   title: {
-    default: "HK Roast Dynasty - Authentic Japanese Dining Philippines",
+    default: "HK Roast Dynasty - Authentic Chinese Dining Philippines",
     template: "%s | HK Roast Dynasty"
   },
   
   description:
-    "Authentic Japanese cuisine across Philippines. Premium yakitori, sushi & ramen at Santa Rosa, Calamba, Alabang, Lipa & Dasmariñas. Reserve now!",
+    "Authentic Chinese cuisine across Philippines. Premium yakitori, sushi & ramen at Santa Rosa, Calamba, Alabang, Lipa & Dasmariñas. Reserve now!",
   
   keywords: [
     // Location-specific keywords - Santa Rosa
-    "Japanese restaurant Santa Rosa",
-    "Japanese restaurant Santa Rosa Laguna",
+    "Chinese restaurant Santa Rosa",
+    "Chinese restaurant Santa Rosa Laguna",
     "HK Roast Dynasty Santa Rosa",
     "yakitori Santa Rosa",
     "sushi Santa Rosa",
     "ramen Santa Rosa",
-    "Japanese restaurant Tagaytay Road",
-    "Japanese restaurant near me Santa Rosa",
+    "Chinese restaurant Tagaytay Road",
+    "Chinese restaurant near me Santa Rosa",
     
     // Location-specific keywords - Calamba
-    "Japanese restaurant Calamba",
+    "Chinese restaurant Calamba",
     "HK Roast Dynasty Calamba",
     "yakitori Calamba",
     "sushi Calamba",
-    "Japanese restaurant Calamba Laguna",
+    "Chinese restaurant Calamba Laguna",
     
     // Location-specific keywords - Alabang Las Piñas
-    "Japanese restaurant Alabang",
-    "Japanese restaurant Las Piñas",
+    "Chinese restaurant Alabang",
+    "Chinese restaurant Las Piñas",
     "HK Roast Dynasty Alabang",
     "Alabang West Parade restaurant",
-    "Japanese restaurant Almanza Dos",
+    "Chinese restaurant Almanza Dos",
     "yakitori Alabang",
     "sushi Las Piñas",
     
     // Location-specific keywords - Lipa City
-    "Japanese restaurant Lipa City",
-    "Japanese restaurant Batangas",
+    "Chinese restaurant Lipa City",
+    "Chinese restaurant Batangas",
     "HK Roast Dynasty Lipa",
     "LIMA Estate restaurant",
     "Outlets at LIMA restaurant",
@@ -53,42 +53,42 @@ export const metadata: Metadata = {
     "sushi Batangas",
     
     // Location-specific keywords - Dasmariñas
-    "Japanese restaurant Dasmariñas",
-    "Japanese restaurant Cavite",
+    "Chinese restaurant Dasmariñas",
+    "Chinese restaurant Cavite",
     "HK Roast Dynasty Dasmariñas",
     "yakitori Dasmariñas",
     "sushi Cavite",
-    "Japanese restaurant Cavite",
+    "Chinese restaurant Cavite",
     
     // General location keywords
-    "Japanese restaurant Laguna",
-    "Japanese restaurant South Metro Manila",
-    "Japanese restaurant Philippines",
-    "best Japanese food Laguna",
-    "Japanese restaurant near me",
+    "Chinese restaurant Laguna",
+    "Chinese restaurant South Metro Manila",
+    "Chinese restaurant Philippines",
+    "best Chinese food Laguna",
+    "Chinese restaurant near me",
     
     // Cuisine-specific keywords
     "authentic yakitori Philippines",
     "fresh sushi Philippines",
     "authentic ramen Philippines",
     "tonkotsu ramen Laguna",
-    "Japanese BBQ Philippines",
+    "Chinese BBQ Philippines",
     "takoyaki Philippines",
     "gyoza Philippines",
     
     // Experience keywords
-    "authentic Japanese cuisine",
-    "traditional Japanese restaurant",
-    "Japanese sake bar",
-    "Japanese craft beer",
-    "family dining Japanese",
+    "authentic Chinese cuisine",
+    "traditional Chinese restaurant",
+    "Chinese sake bar",
+    "Chinese craft beer",
+    "family dining Chinese",
     
     // Occasion keywords
-    "Japanese restaurant for dates",
-    "business lunch Japanese",
-    "family restaurant Japanese",
-    "Japanese restaurant reservations",
-    "private dining Japanese",
+    "Chinese restaurant for dates",
+    "business lunch Chinese",
+    "family restaurant Chinese",
+    "Chinese restaurant reservations",
+    "private dining Chinese",
     
     // Brand
     "HK Roast Dynasty",
@@ -110,9 +110,9 @@ export const metadata: Metadata = {
     alternateLocale: ["en_US", "ja_JP"],
     url: "https://hkroastdynasty.com",
     siteName: "HK Roast Dynasty",
-    title: "HK Roast Dynasty - Authentic Japanese Restaurant Philippines | Multiple Branches",
+    title: "HK Roast Dynasty - Authentic Chinese Restaurant Philippines | Multiple Branches",
     description:
-      "Experience authentic Japanese cuisine at HK Roast Dynasty Restaurant. Branches in Santa Rosa, Calamba, Alabang, Lipa City, and Dasmariñas. Premium yakitori, fresh sushi, ramen, and Japanese sake. Book your table now!",
+      "Experience authentic Chinese cuisine at HK Roast Dynasty Restaurant. Branches in Santa Rosa, Calamba, Alabang, Lipa City, and Dasmariñas. Premium yakitori, fresh sushi, ramen, and Chinese sake. Book your table now!",
     images: [
       {
         url: "https://hkroastdynasty.com/og-image.jpg",
@@ -139,7 +139,7 @@ export const metadata: Metadata = {
         url: "https://hkroastdynasty.com/signature-dishes.jpg",
         width: 1200,
         height: 630,
-        alt: "Premium Japanese Dishes at HK Roast Dynasty",
+        alt: "Premium Chinese Dishes at HK Roast Dynasty",
         type: "image/jpeg",
       },
     ],
@@ -148,9 +148,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "HK Roast Dynasty - Authentic Japanese Dining Philippines",
+    title: "HK Roast Dynasty - Authentic Chinese Dining Philippines",
     description:
-      "Experience authentic Japanese cuisine at our multiple branches: Santa Rosa, Calamba, Alabang, Lipa City & Dasmariñas. Premium yakitori, sushi, ramen & sake.",
+      "Experience authentic Chinese cuisine at our multiple branches: Santa Rosa, Calamba, Alabang, Lipa City & Dasmariñas. Premium yakitori, sushi, ramen & sake.",
     images: ["https://hkroastdynasty.com/og-image.jpg"],
     creator: "@ipponyariph",
     site: "@ipponyariph",
@@ -192,7 +192,7 @@ export const metadata: Metadata = {
   },
 
   category: "restaurant",
-  classification: "Japanese Restaurant",
+  classification: "Chinese Restaurant",
   
   robots: {
     index: true,
@@ -264,7 +264,7 @@ export default function RootLayout({
       "https://hkroastdynasty.com/signature-dishes.jpg"
     ],
     "description": "Authentic Hong Kong roast restaurant chain in the Philippines. Specializing in roast duck, siu yuk, char siu, and Cantonese favorites. Multiple branches across Santa Rosa, Calamba, Alabang, Lipa City, and Dasmariñas.",
-    "servesCuisine": ["Japanese", "Asian", "Yakitori", "Sushi", "Ramen"],
+    "servesCuisine": ["Chinese", "Asian", "Yakitori", "Sushi", "Ramen"],
     "priceRange": "₱₱-₱₱₱",
     "currenciesAccepted": "PHP",
     "paymentAccepted": "Cash, Credit Card, Debit Card, GCash, Maya",
@@ -595,7 +595,7 @@ export default function RootLayout({
         "name": "What type of cuisine does HK Roast Dynasty serve?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "HK Roast Dynasty specializes in authentic Japanese cuisine including premium yakitori (grilled skewers), fresh sushi and sashimi, authentic ramen, takoyaki, gyoza, and a curated selection of Japanese sake and craft beer."
+          "text": "HK Roast Dynasty specializes in authentic Chinese cuisine including premium yakitori (grilled skewers), fresh sushi and sashimi, authentic ramen, takoyaki, gyoza, and a curated selection of Chinese sake and craft beer."
         }
       },
       {
@@ -623,12 +623,12 @@ export default function RootLayout({
     "@type": "Menu",
     "@id": "https://hkroastdynasty.com/#menu",
     "name": "HK Roast Dynasty Menu",
-    "description": "Authentic Japanese cuisine menu featuring yakitori, sushi, ramen, and more",
+    "description": "Authentic Chinese cuisine menu featuring yakitori, sushi, ramen, and more",
     "hasMenuSection": [
       {
         "@type": "MenuSection",
         "name": "Yakitori",
-        "description": "Premium Japanese grilled skewers",
+        "description": "Premium Chinese grilled skewers",
         "image": "https://hkroastdynasty.com/menu/yakitori.jpg"
       },
       {
@@ -640,19 +640,19 @@ export default function RootLayout({
       {
         "@type": "MenuSection",
         "name": "Ramen",
-        "description": "Authentic Japanese ramen bowls",
+        "description": "Authentic Chinese ramen bowls",
         "image": "https://hkroastdynasty.com/menu/ramen.jpg"
       },
       {
         "@type": "MenuSection",
-        "name": "Japanese Appetizers",
-        "description": "Traditional Japanese starters including takoyaki and gyoza",
+        "name": "Chinese Appetizers",
+        "description": "Traditional Chinese starters including takoyaki and gyoza",
         "image": "https://hkroastdynasty.com/menu/appetizers.jpg"
       },
       {
         "@type": "MenuSection",
         "name": "Beverages",
-        "description": "Japanese sake, craft beer, and specialty drinks",
+        "description": "Chinese sake, craft beer, and specialty drinks",
         "image": "https://hkroastdynasty.com/menu/beverages.jpg"
       }
     ],

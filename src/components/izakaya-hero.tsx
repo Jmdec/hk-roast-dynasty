@@ -18,7 +18,7 @@ export default function IzakayaHero() {
           <div className="space-y-8">
             <div className="flex items-center gap-3 mb-4">
               <span className="text-3xl">🇯🇵</span>
-              <span className="text-lg font-medium text-white tracking-wide">AUTHENTIC JAPANESE IZAKAYA</span>
+              <span className="text-lg font-medium text-white tracking-wide">AUTHENTIC Chinese </span>
             </div>
 
             <h1 className="text-5xl lg:text-6xl font-bold leading-tight">
@@ -36,7 +36,7 @@ export default function IzakayaHero() {
 
             <p className="text-lg text-white leading-relaxed">
               🍗 <span className="font-medium">Itadakimasu!</span> Join our family and discover why we're the most
-              beloved Japanese izakaya in town. Fresh ingredients, traditional recipes, and that special Japanese
+              beloved Chinese izakaya in town. Fresh ingredients, traditional recipes, and that special Chinese
               hospitality await you!
             </p>
 
@@ -67,7 +67,7 @@ export default function IzakayaHero() {
                   <Flame className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-white">Authentic Flavors</h3>
-                <p className="text-sm text-white">Traditional Japanese recipes from Tokyo</p>
+                <p className="text-sm text-white">Traditional Chinese recipes from Tokyo</p>
               </CardContent>
             </Card>
 
@@ -77,7 +77,7 @@ export default function IzakayaHero() {
                   <Heart className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-white">Made with Love</h3>
-                <p className="text-sm text-white">Every dish crafted with Japanese heart</p>
+                <p className="text-sm text-white">Every dish crafted with Chinese heart</p>
               </CardContent>
             </Card>
 
@@ -87,7 +87,7 @@ export default function IzakayaHero() {
                   <Users className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-white">Family Atmosphere</h3>
-                <p className="text-sm text-white">Warm Japanese hospitality & community</p>
+                <p className="text-sm text-white">Warm Chinese hospitality & community</p>
               </CardContent>
             </Card>
 
@@ -97,7 +97,7 @@ export default function IzakayaHero() {
                   <Award className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-white">Award Winning</h3>
-                <p className="text-sm text-white">Best Japanese izakaya 3 years running</p>
+                <p className="text-sm text-white">Best Chinese izakaya 3 years running</p>
               </CardContent>
             </Card>
           </div>

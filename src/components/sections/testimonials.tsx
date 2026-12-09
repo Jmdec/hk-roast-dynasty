@@ -81,7 +81,7 @@ export default function TestimonialsSection() {
             </span>
           </h2>
           <p className="text-xl text-neutral-900 max-w-2xl mx-auto">
-            Join thousands of satisfied customers who have experienced authentic Japanese hospitality
+            Join thousands of satisfied customers who have experienced authentic Chinese hospitality
           </p>
         </div>
 

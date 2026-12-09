@@ -19,6 +19,7 @@ import {
 import type { LucideIcon } from "lucide-react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { Toaster } from "@/components/ui/sonner";
 import { toast } from "sonner";
 
@@ -188,16 +189,20 @@ function RegisterForm() {
             燒
           </span>
 
+          {/* Logo is black on white: inverted + screen-blended to show as white on the dark panel */}
           <Link
             href="/"
-            className="relative z-10 inline-flex items-center gap-3"
+            aria-label="HK Roast Dynasty home"
+            className="relative z-10 inline-block w-fit"
           >
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-lg font-black text-black">
-              HK
-            </span>
-            <span className="text-xl font-semibold tracking-wide text-white">
-              HK Roast Dynasty
-            </span>
+            <Image
+              src="/hk-roast-dynasty-logo.png"
+              alt="HK Roast Dynasty"
+              width={300}
+              height={200}
+              priority
+              className="h-28 w-auto object-contain invert mix-blend-screen"
+            />
           </Link>
 
           <div className="relative z-10 max-w-lg">
@@ -220,14 +225,17 @@ function RegisterForm() {
           {/* Mobile brand bar */}
           <Link
             href="/"
-            className="flex items-center gap-3 bg-black px-6 py-5 lg:hidden"
+            aria-label="HK Roast Dynasty home"
+            className="flex items-center bg-black px-6 py-4 lg:hidden"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white text-sm font-black text-black">
-              HK
-            </span>
-            <span className="text-lg font-semibold text-white">
-              HK Roast Dynasty
-            </span>
+            <Image
+              src="/hk-roast-dynasty-logo.png"
+              alt="HK Roast Dynasty"
+              width={300}
+              height={200}
+              priority
+              className="h-14 w-auto object-contain invert mix-blend-screen"
+            />
           </Link>
 
           <div className="flex flex-1 items-center justify-center px-6 py-12 sm:px-10">

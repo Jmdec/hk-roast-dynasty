@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Heart, Users, Award, Flame } from "lucide-react"
 
-export default function JapaneseRestaurantHero() {
+export default function ChineseRestaurantHero() {
   return (
     <section className="relative py-20 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-br from-neutral-50 via-neutral-50 to-neutral-50">
@@ -18,7 +18,7 @@ export default function JapaneseRestaurantHero() {
           <div className="space-y-8">
             <div className="flex items-center gap-3 mb-4">
               <span className="text-3xl">🇯🇵</span>
-              <span className="text-lg font-medium text-white tracking-wide">AUTHENTIC JAPANESE CUISINE</span>
+              <span className="text-lg font-medium text-white tracking-wide">AUTHENTIC Chinese CUISINE</span>
             </div>
 
             <h1 className="text-5xl lg:text-6xl font-bold leading-tight">
@@ -31,13 +31,13 @@ export default function JapaneseRestaurantHero() {
             <p className="text-xl text-white leading-relaxed">
               Experience the heart of Japan in every bite! Our master chefs bring you
               <span className="font-semibold text-white"> authentic flavors</span> from Tokyo’s vibrant streets to
-              your table. From sizzling Japanese BBQ to savory ramen, every dish is crafted with passion and tradition.
+              your table. From sizzling Chinese BBQ to savory ramen, every dish is crafted with passion and tradition.
             </p>
 
             <p className="text-lg text-white leading-relaxed">
-              🍱 <span className="font-medium">Arigatou for loving Japanese food!</span> Join our family and discover why
-              we’re the most beloved Japanese restaurant in town. Fresh ingredients, traditional recipes, and that warm
-              Japanese hospitality await you!
+              🍱 <span className="font-medium">Arigatou for loving Chinese food!</span> Join our family and discover why
+              we’re the most beloved Chinese restaurant in town. Fresh ingredients, traditional recipes, and that warm
+              Chinese hospitality await you!
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -67,7 +67,7 @@ export default function JapaneseRestaurantHero() {
                   <Flame className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-white">Authentic Flavors</h3>
-                <p className="text-sm text-white">Traditional Japanese recipes from Tokyo</p>
+                <p className="text-sm text-white">Traditional Chinese recipes from Tokyo</p>
               </CardContent>
             </Card>
 
@@ -77,7 +77,7 @@ export default function JapaneseRestaurantHero() {
                   <Heart className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-white">Made with Love</h3>
-                <p className="text-sm text-white">Every dish crafted with Japanese passion</p>
+                <p className="text-sm text-white">Every dish crafted with Chinese passion</p>
               </CardContent>
             </Card>
 
@@ -87,7 +87,7 @@ export default function JapaneseRestaurantHero() {
                   <Users className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-white">Family Atmosphere</h3>
-                <p className="text-sm text-white">Warm Japanese hospitality & community</p>
+                <p className="text-sm text-white">Warm Chinese hospitality & community</p>
               </CardContent>
             </Card>
 
@@ -97,7 +97,7 @@ export default function JapaneseRestaurantHero() {
                   <Award className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-white">Award Winning</h3>
-                <p className="text-sm text-white">Best Japanese restaurant 3 years running</p>
+                <p className="text-sm text-white">Best Chinese restaurant 3 years running</p>
               </CardContent>
             </Card>
           </div>
