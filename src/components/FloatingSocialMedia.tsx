@@ -1,49 +1,56 @@
-"use client"
+"use client";
 
-import { useState } from "react"
-import { usePathname } from "next/navigation"
-import { Facebook, Instagram, MessageCircle, Phone, Share2, X } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { useState } from "react";
+import { usePathname } from "next/navigation";
+import {
+  Facebook,
+  Instagram,
+  MessageCircle,
+  Phone,
+  Share2,
+  X,
+} from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export default function FloatingSocialMedia() {
-  const [isOpen, setIsOpen] = useState(false)
-  const pathname = usePathname()
+  const [isOpen, setIsOpen] = useState(false);
+  const pathname = usePathname();
 
   // Hide on login and registration pages
   if (pathname === "/login" || pathname === "/register") {
-    return null
+    return null;
   }
 
   const socialLinks = [
     {
       name: "Facebook",
       icon: Facebook,
-      href: "https://www.facebook.com/ipponyarijapresto",
+      href: "",
       bgColor: "bg-[#1877F2]",
       hoverColor: "hover:bg-[#0d5dcc]",
     },
     {
       name: "Instagram",
       icon: Instagram,
-      href: "https://www.instagram.com/ipponyari/?hl=en",
+      href: "",
       bgColor: "bg-[#747474]",
       hoverColor: "hover:bg-[#616161]",
     },
     {
       name: "WhatsApp",
       icon: MessageCircle,
-      href: "https://wa.me/(049)5411635",
+      href: "",
       bgColor: "bg-[#25D366]",
       hoverColor: "hover:bg-[#1fb855]",
     },
     {
       name: "Call Us",
       icon: Phone,
-      href: "tel:(049) 541 1635",
+      href: "",
       bgColor: "bg-neutral-700",
       hoverColor: "hover:bg-neutral-700",
     },
-  ]
+  ];
 
   return (
     <div className="fixed right-4 bottom-24 md:top-1/2 md:bottom-auto md:-translate-y-1/2 z-30 flex flex-col gap-4">
@@ -83,5 +90,5 @@ export default function FloatingSocialMedia() {
         {isOpen ? <X className="h-6 w-6" /> : <Share2 className="h-6 w-6" />}
       </Button>
     </div>
-  )
+  );
 }
