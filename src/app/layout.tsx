@@ -1,165 +1,86 @@
-import type React from "react"
-import type { Metadata } from "next"
-import ClientLayout from "./ClientLayout"
-import ServiceWorkerProvider from "@/components/ServiceWorkerProvider"
+import type React from "react";
+import type { Metadata } from "next";
+import ClientLayout from "./ClientLayout";
+import ServiceWorkerProvider from "@/components/ServiceWorkerProvider";
 
-import "./globals.css"
+import "./globals.css";
+
+const SITE_URL = "https://hkroastdynasty.com";
+const SITE_NAME = "HK Roast Dynasty";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hkroastdynasty.com"),
-  
+  metadataBase: new URL(SITE_URL),
+
   title: {
-    default: "HK Roast Dynasty - Authentic Chinese Dining Philippines",
-    template: "%s | HK Roast Dynasty"
+    default: "HK Roast Dynasty | Authentic Chinese Cuisine",
+    template: "%s | HK Roast Dynasty",
   },
-  
+
   description:
-    "Authentic Chinese cuisine across Philippines. Premium yakitori, sushi & ramen at Santa Rosa, Calamba, Alabang, Lipa & Dasmariñas. Reserve now!",
-  
+    "Discover authentic Hong Kong roast and traditional Chinese cuisine at HK Roast Dynasty. Enjoy delicious roast duck, char siu, siu yuk, and Cantonese specialties.",
+
   keywords: [
-    // Location-specific keywords - Santa Rosa
-    "Chinese restaurant Santa Rosa",
-    "Chinese restaurant Santa Rosa Laguna",
-    "HK Roast Dynasty Santa Rosa",
-    "yakitori Santa Rosa",
-    "sushi Santa Rosa",
-    "ramen Santa Rosa",
-    "Chinese restaurant Tagaytay Road",
-    "Chinese restaurant near me Santa Rosa",
-    
-    // Location-specific keywords - Calamba
-    "Chinese restaurant Calamba",
-    "HK Roast Dynasty Calamba",
-    "yakitori Calamba",
-    "sushi Calamba",
-    "Chinese restaurant Calamba Laguna",
-    
-    // Location-specific keywords - Alabang Las Piñas
-    "Chinese restaurant Alabang",
-    "Chinese restaurant Las Piñas",
-    "HK Roast Dynasty Alabang",
-    "Alabang West Parade restaurant",
-    "Chinese restaurant Almanza Dos",
-    "yakitori Alabang",
-    "sushi Las Piñas",
-    
-    // Location-specific keywords - Lipa City
-    "Chinese restaurant Lipa City",
-    "Chinese restaurant Batangas",
-    "HK Roast Dynasty Lipa",
-    "LIMA Estate restaurant",
-    "Outlets at LIMA restaurant",
-    "yakitori Lipa City",
-    "sushi Batangas",
-    
-    // Location-specific keywords - Dasmariñas
-    "Chinese restaurant Dasmariñas",
-    "Chinese restaurant Cavite",
-    "HK Roast Dynasty Dasmariñas",
-    "yakitori Dasmariñas",
-    "sushi Cavite",
-    "Chinese restaurant Cavite",
-    
-    // General location keywords
-    "Chinese restaurant Laguna",
-    "Chinese restaurant South Metro Manila",
-    "Chinese restaurant Philippines",
-    "best Chinese food Laguna",
-    "Chinese restaurant near me",
-    
-    // Cuisine-specific keywords
-    "authentic yakitori Philippines",
-    "fresh sushi Philippines",
-    "authentic ramen Philippines",
-    "tonkotsu ramen Laguna",
-    "Chinese BBQ Philippines",
-    "takoyaki Philippines",
-    "gyoza Philippines",
-    
-    // Experience keywords
-    "authentic Chinese cuisine",
-    "traditional Chinese restaurant",
-    "Chinese sake bar",
-    "Chinese craft beer",
-    "family dining Chinese",
-    
-    // Occasion keywords
-    "Chinese restaurant for dates",
-    "business lunch Chinese",
-    "family restaurant Chinese",
-    "Chinese restaurant reservations",
-    "private dining Chinese",
-    
-    // Brand
     "HK Roast Dynasty",
-    "Ippon Yari",
-    "HK Roast Dynasty Restaurant",
-    "HK Roast Dynasty Philippines",
+    "Chinese Restaurant",
+    "Hong Kong Roast",
+    "Hong Kong Roast Duck",
+    "Chinese BBQ",
+    "Cantonese Cuisine",
+    "Roast Duck",
+    "Siu Yuk",
+    "Char Siu",
+    "Chinese Roasted Pork",
+    "Chinese Food",
+    "Traditional Chinese Cuisine",
+    "Cantonese BBQ",
+    "Chinese Rice Meals",
+    "Chinese Noodles",
+    "Chinese Appetizers",
+    "Authentic Chinese Food Philippines",
+    "Chinese Restaurant Philippines",
+    "Chinese Food Menu",
+    "Hong Kong Cuisine",
+    "Chinese Dining",
   ],
-  
-  authors: [{ name: "HK Roast Dynasty" }],
-  creator: "HK Roast Dynasty",
-  publisher: "HK Roast Dynasty Restaurant Group",
-  applicationName: "HK Roast Dynasty",
+
+  authors: [{ name: SITE_NAME }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  applicationName: SITE_NAME,
   referrer: "origin-when-cross-origin",
   manifest: "/manifest.json",
-  
+
   openGraph: {
     type: "website",
     locale: "en_PH",
-    alternateLocale: ["en_US", "ja_JP"],
-    url: "https://hkroastdynasty.com",
-    siteName: "HK Roast Dynasty",
-    title: "HK Roast Dynasty - Authentic Chinese Restaurant Philippines | Multiple Branches",
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    title: "HK Roast Dynasty | Authentic Chinese Cuisine",
     description:
-      "Experience authentic Chinese cuisine at HK Roast Dynasty Restaurant. Branches in Santa Rosa, Calamba, Alabang, Lipa City, and Dasmariñas. Premium yakitori, fresh sushi, ramen, and Chinese sake. Book your table now!",
+      "Explore the flavors of authentic Hong Kong roast and traditional Cantonese cuisine. Discover our Chinese food menu featuring roast duck, char siu, siu yuk, and more.",
     images: [
       {
-        url: "https://hkroastdynasty.com/og-image.jpg",
+        url: `${SITE_URL}/og-image.jpg`,
         width: 1200,
         height: 630,
-        alt: "HK Roast Dynasty Philippines",
-        type: "image/jpeg",
-      },
-      {
-        url: "https://hkroastdynasty.com/restaurant-exterior.jpg",
-        width: 1200,
-        height: 630,
-        alt: "HK Roast Dynasty Restaurant Exterior",
-        type: "image/jpeg",
-      },
-      {
-        url: "https://hkroastdynasty.com/restaurant-interior.jpg",
-        width: 1200,
-        height: 630,
-        alt: "HK Roast Dynasty Restaurant Interior Ambiance",
-        type: "image/jpeg",
-      },
-      {
-        url: "https://hkroastdynasty.com/signature-dishes.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Premium Chinese Dishes at HK Roast Dynasty",
+        alt: "HK Roast Dynasty Chinese Restaurant",
         type: "image/jpeg",
       },
     ],
-    countryName: "Philippines",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "HK Roast Dynasty - Authentic Chinese Dining Philippines",
+    title: "HK Roast Dynasty | Chinese Restaurant",
     description:
-      "Experience authentic Chinese cuisine at our multiple branches: Santa Rosa, Calamba, Alabang, Lipa City & Dasmariñas. Premium yakitori, sushi, ramen & sake.",
-    images: ["https://hkroastdynasty.com/og-image.jpg"],
-    creator: "@ipponyariph",
-    site: "@ipponyariph",
+      "Authentic Hong Kong roast, Chinese BBQ, and traditional Cantonese specialties.",
+    images: [`${SITE_URL}/og-image.jpg`],
   },
 
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "HK Roast Dynasty Restaurant",
+    title: SITE_NAME,
     startupImage: [
       {
         url: "/apple-splash-2048-2732.jpg",
@@ -191,16 +112,13 @@ export const metadata: Metadata = {
     ],
   },
 
-  category: "restaurant",
+  category: "food",
   classification: "Chinese Restaurant",
-  
+
   robots: {
     index: true,
     follow: true,
     nocache: false,
-    noarchive: false,
-    noimageindex: false,
-    nosnippet: false,
     googleBot: {
       index: true,
       follow: true,
@@ -210,21 +128,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  
+
   alternates: {
-    canonical: "https://hkroastdynasty.com",
-    languages: {
-      "en-PH": "https://hkroastdynasty.com",
-      "en-US": "https://hkroastdynasty.com/en",
-    },
-  },
-  
-  verification: {
-    google: "your-google-search-console-verification-code",
-    yandex: "your-yandex-verification-code",
-    other: {
-      "facebook-domain-verification": "your-facebook-domain-verification",
-    },
+    canonical: SITE_URL,
   },
 
   other: {
@@ -232,7 +138,7 @@ export const metadata: Metadata = {
     "apple-mobile-web-app-capable": "yes",
     "apple-mobile-web-app-status-bar-style": "black-translucent",
   },
-}
+};
 
 export const viewport = {
   themeColor: [
@@ -243,513 +149,223 @@ export const viewport = {
   initialScale: 1,
   maximumScale: 5,
   userScalable: true,
-  viewportFit: "cover",
-}
+  viewportFit: "cover" as const,
+};
 
 export default function RootLayout({
   children,
 }: {
-  children: React.ReactNode
+  children: React.ReactNode;
 }) {
-  // Restaurant Chain Schema - Enhanced
-  const restaurantChainSchema = {
+  // Restaurant Schema
+  const restaurantSchema = {
     "@context": "https://schema.org",
     "@type": "Restaurant",
-    "@id": "https://hkroastdynasty.com/#restaurant",
-    "name": "HK Roast Dynasty",
-    "alternateName": "Ippon Yari",
-    "image": [
-      "https://hkroastdynasty.com/restaurant-exterior.jpg",
-      "https://hkroastdynasty.com/restaurant-interior.jpg",
-      "https://hkroastdynasty.com/signature-dishes.jpg"
-    ],
-    "description": "Authentic Hong Kong roast restaurant chain in the Philippines. Specializing in roast duck, siu yuk, char siu, and Cantonese favorites. Multiple branches across Santa Rosa, Calamba, Alabang, Lipa City, and Dasmariñas.",
-    "servesCuisine": ["Chinese", "Asian", "Yakitori", "Sushi", "Ramen"],
-    "priceRange": "₱₱-₱₱₱",
-    "currenciesAccepted": "PHP",
-    "paymentAccepted": "Cash, Credit Card, Debit Card, GCash, Maya",
-    
-    "telephone": "(049) 541 1635",
-    "email": "reservations@ipponyariph.com",
-    "url": "https://hkroastdynasty.com",
-    
-    "menu": "https://hkroastdynasty.com/menu",
-    "acceptsReservations": true,
-    "hasMenu": "https://hkroastdynasty.com/menu",
-    
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "11:00",
-        "closes": "22:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Saturday", "Sunday"],
-        "opens": "10:00",
-        "closes": "23:00"
-      }
-    ],
-    
-    "areaServed": [
-      {
-        "@type": "City",
-        "name": "Santa Rosa",
-        "containedInPlace": {
-          "@type": "State",
-          "name": "Laguna"
-        }
-      },
-      {
-        "@type": "City",
-        "name": "Calamba",
-        "containedInPlace": {
-          "@type": "State",
-          "name": "Laguna"
-        }
-      },
-      {
-        "@type": "City",
-        "name": "Las Piñas",
-        "containedInPlace": {
-          "@type": "State",
-          "name": "Metro Manila"
-        }
-      },
-      {
-        "@type": "City",
-        "name": "Lipa City",
-        "containedInPlace": {
-          "@type": "State",
-          "name": "Batangas"
-        }
-      },
-      {
-        "@type": "City",
-        "name": "Dasmariñas",
-        "containedInPlace": {
-          "@type": "State",
-          "name": "Cavite"
-        }
-      }
-    ],
-    
-    "branchOf": [
-      {
-        "@type": "Restaurant",
-        "name": "HK Roast Dynasty Santa Rosa",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Santa Rosa-Tagaytay Road",
-          "addressLocality": "Santa Rosa",
-          "addressRegion": "Laguna",
-          "postalCode": "4026",
-          "addressCountry": "PH"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": "14.2691",
-          "longitude": "121.1139"
-        },
-        "telephone": "(049) 541 1635",
-        "url": "https://hkroastdynasty.com/locations/santa-rosa-laguna"
-      },
-      {
-        "@type": "Restaurant",
-        "name": "Ippon Yari Calamba",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Calamba",
-          "addressRegion": "Laguna",
-          "postalCode": "4027",
-          "addressCountry": "PH"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": "14.2114",
-          "longitude": "121.1655"
-        },
-        "url": "https://hkroastdynasty.com/locations/calamba-laguna"
-      },
-      {
-        "@type": "Restaurant",
-        "name": "HK Roast Dynasty Alabang",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Alabang West Parade, Almanza Dos",
-          "addressLocality": "Las Piñas",
-          "addressRegion": "Metro Manila",
-          "postalCode": "1750",
-          "addressCountry": "PH"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": "14.4165",
-          "longitude": "121.0096"
-        },
-        "url": "https://hkroastdynasty.com/locations/alabang-las-pinas"
-      },
-      {
-        "@type": "Restaurant",
-        "name": "HK Roast Dynasty Lipa City",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "The Outlets at LIMA Estate",
-          "addressLocality": "Lipa City",
-          "addressRegion": "Batangas",
-          "postalCode": "4217",
-          "addressCountry": "PH"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": "13.9411",
-          "longitude": "121.1633"
-        },
-        "url": "https://hkroastdynasty.com/locations/lipa-city-batangas"
-      },
-      {
-        "@type": "Restaurant",
-        "name": "HK Roast Dynasty Dasmariñas",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Dasmariñas",
-          "addressRegion": "Cavite",
-          "postalCode": "4114",
-          "addressCountry": "PH"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": "14.3294",
-          "longitude": "120.9366"
-        },
-        "url": "https://hkroastdynasty.com/locations/dasmarinas-cavite"
-      }
-    ],
-    
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.7",
-      "reviewCount": "128",
-      "bestRating": "5",
-      "worstRating": "1"
+    "@id": `${SITE_URL}/#restaurant`,
+    name: SITE_NAME,
+    url: SITE_URL,
+    image: `${SITE_URL}/og-image.jpg`,
+    description:
+      "HK Roast Dynasty serves authentic Hong Kong roast and traditional Chinese cuisine, specializing in roast duck, siu yuk, char siu, and Cantonese specialties.",
+    servesCuisine: ["Chinese", "Hong Kong Cuisine", "Cantonese"],
+    priceRange: "₱₱-₱₱₱",
+    currenciesAccepted: "PHP",
+    menu: `${SITE_URL}/menu`,
+    hasMenu: {
+      "@type": "Menu",
+      "@id": `${SITE_URL}/#menu`,
+      name: "HK Roast Dynasty Chinese Restaurant Menu",
+      url: `${SITE_URL}/menu`,
     },
-    
-    "amenityFeature": [
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Free Wi-Fi",
-        "value": true
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Family Friendly",
-        "value": true
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Dine-in",
-        "value": true
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Takeout",
-        "value": true
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Wheelchair Accessible",
-        "value": true
-      }
-    ],
-    
-    "potentialAction": {
-      "@type": "ReserveAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://hkroastdynasty.com/reservations",
-        "actionPlatform": [
-          "http://schema.org/DesktopWebPlatform",
-          "http://schema.org/MobileWebPlatform"
-        ]
-      },
-      "result": {
-        "@type": "Reservation",
-        "name": "Table Reservation"
-      }
-    }
-  }
+  };
 
   // Organization Schema
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": "https://hkroastdynasty.com/#organization",
-    "name": "HK Roast Dynasty",
-    "url": "https://hkroastdynasty.com",
-    "logo": "https://hkroastdynasty.com/logo.png",
-    "image": "https://hkroastdynasty.com/og-image.jpg",
-    "description": "Authentic Hong Kong roast restaurant chain with multiple branches across the Philippines",
-    "email": "info@ipponyariph.com",
-    "telephone": "(049) 541 1635",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Santa Rosa-Tagaytay Road",
-      "addressLocality": "Santa Rosa",
-      "addressRegion": "Laguna",
-      "postalCode": "4026",
-      "addressCountry": "PH"
-    },
-    "sameAs": [
-      "https://www.facebook.com/ipponyariph",
-      "https://www.instagram.com/ipponyariph",
-      "https://twitter.com/ipponyariph",
-      "https://www.tiktok.com/@ipponyariph"
-    ],
-    "foundingDate": "2020",
-    "numberOfEmployees": {
-      "@type": "QuantitativeValue",
-      "value": "50-100"
-    }
-  }
+    "@id": `${SITE_URL}/#organization`,
+    name: SITE_NAME,
+    url: SITE_URL,
+    logo: `${SITE_URL}/logo.png`,
+    image: `${SITE_URL}/og-image.jpg`,
+    description:
+      "HK Roast Dynasty specializes in Hong Kong roast, Chinese BBQ, and authentic Cantonese cuisine.",
+  };
 
-  // WebSite Schema
+  // Website Schema
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": "https://hkroastdynasty.com/#website",
-    "url": "https://hkroastdynasty.com",
-    "name": "HK Roast Dynasty Philippines",
-    "description": "Authentic Hong Kong Roast Restaurant Chain in the Philippines",
-    "publisher": {
-      "@id": "https://hkroastdynasty.com/#organization"
+    "@id": `${SITE_URL}/#website`,
+    url: SITE_URL,
+    name: SITE_NAME,
+    description:
+      "Explore the authentic Chinese cuisine and menu of HK Roast Dynasty.",
+    publisher: {
+      "@id": `${SITE_URL}/#organization`,
     },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://hkroastdynasty.com/search?q={search_term_string}"
-      },
-      "query-input": "required name=search_term_string"
-    },
-    "inLanguage": "en-PH"
-  }
-
-  // Breadcrumb Schema
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://hkroastdynasty.com"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Locations",
-        "item": "https://hkroastdynasty.com/locations"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": "Menu",
-        "item": "https://hkroastdynasty.com/menu"
-      }
-    ]
-  }
-
-  // FAQ Schema
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Where are HK Roast Dynasty branches located?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "HK Roast Dynasty has 5 branches across the Philippines: Santa Rosa Laguna on Tagaytay Road, Calamba Laguna, Alabang West Parade in Las Piñas Metro Manila, The Outlets at LIMA Estate in Lipa City Batangas, and Dasmariñas Cavite."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does HK Roast Dynasty accept reservations?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, HK Roast Dynasty accepts reservations for all branches. You can call (049) 541 1635 or book online through our website at hkroastdynasty.com/reservations."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What are HK Roast Dynasty's operating hours?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "HK Roast Dynasty is open Monday to Friday from 11:00 AM to 10:00 PM, and Saturday to Sunday from 10:00 AM to 11:00 PM. Hours may vary by branch location."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What type of cuisine does HK Roast Dynasty serve?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "HK Roast Dynasty specializes in authentic Chinese cuisine including premium yakitori (grilled skewers), fresh sushi and sashimi, authentic ramen, takoyaki, gyoza, and a curated selection of Chinese sake and craft beer."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What payment methods does HK Roast Dynasty accept?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "HK Roast Dynasty accepts cash, credit cards, debit cards, GCash, and Maya for payment at all branches."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is HK Roast Dynasty family-friendly?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, HK Roast Dynasty is a family-friendly restaurant welcoming guests of all ages. We offer a comfortable dining atmosphere suitable for families, couples, and business gatherings."
-        }
-      }
-    ]
-  }
+    inLanguage: "en-PH",
+  };
 
   // Menu Schema
   const menuSchema = {
     "@context": "https://schema.org",
     "@type": "Menu",
-    "@id": "https://hkroastdynasty.com/#menu",
-    "name": "HK Roast Dynasty Menu",
-    "description": "Authentic Chinese cuisine menu featuring yakitori, sushi, ramen, and more",
-    "hasMenuSection": [
+    "@id": `${SITE_URL}/#menu`,
+    name: "HK Roast Dynasty Chinese Restaurant Menu",
+    description:
+      "Explore our selection of Hong Kong roast, traditional Chinese BBQ, and Cantonese specialties.",
+    hasMenuSection: [
       {
         "@type": "MenuSection",
-        "name": "Yakitori",
-        "description": "Premium Chinese grilled skewers",
-        "image": "https://hkroastdynasty.com/menu/yakitori.jpg"
+        name: "Hong Kong Roast",
+        description:
+          "Traditional Hong Kong roasted meat specialties, including roast duck and other signature roasts.",
       },
       {
         "@type": "MenuSection",
-        "name": "Sushi & Sashimi",
-        "description": "Fresh sushi and sashimi selection",
-        "image": "https://hkroastdynasty.com/menu/sushi.jpg"
+        name: "Chinese BBQ",
+        description:
+          "Classic Cantonese barbecue favorites, including char siu and siu yuk.",
       },
       {
         "@type": "MenuSection",
-        "name": "Ramen",
-        "description": "Authentic Chinese ramen bowls",
-        "image": "https://hkroastdynasty.com/menu/ramen.jpg"
+        name: "Cantonese Specialties",
+        description:
+          "Traditional Chinese dishes inspired by authentic Cantonese cooking.",
       },
       {
         "@type": "MenuSection",
-        "name": "Chinese Appetizers",
-        "description": "Traditional Chinese starters including takoyaki and gyoza",
-        "image": "https://hkroastdynasty.com/menu/appetizers.jpg"
+        name: "Rice and Noodles",
+        description: "Chinese rice meals and noodle dishes.",
       },
       {
         "@type": "MenuSection",
-        "name": "Beverages",
-        "description": "Chinese sake, craft beer, and specialty drinks",
-        "image": "https://hkroastdynasty.com/menu/beverages.jpg"
-      }
+        name: "Chinese Appetizers",
+        description: "Chinese-style starters and traditional appetizers.",
+      },
+      {
+        "@type": "MenuSection",
+        name: "Beverages",
+        description: "Drinks and refreshments to complement your meal.",
+      },
     ],
-    "inLanguage": "en-PH"
-  }
+    inLanguage: "en-PH",
+  };
+
+  // Breadcrumb Schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: SITE_URL,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Menu",
+        item: `${SITE_URL}/menu`,
+      },
+    ],
+  };
 
   return (
     <html lang="en-PH">
       <head>
-        {/* Primary Structured Data - Restaurant Chain */}
+        {/* Restaurant Structured Data */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(restaurantChainSchema) }}
-        />
-        
-        {/* Organization Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-        />
-        
-        {/* Website Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(restaurantSchema),
+          }}
         />
 
-        {/* Breadcrumb Schema */}
+        {/* Organization Structured Data */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema),
+          }}
         />
 
-        {/* FAQ Schema */}
+        {/* Website Structured Data */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema),
+          }}
         />
 
-        {/* Menu Schema */}
+        {/* Menu Structured Data */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(menuSchema) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(menuSchema),
+          }}
         />
-        
-        {/* Open Graph Image Tags */}
-        <meta property="og:image" content="https://hkroastdynasty.com/og-image.jpg" />
-        <meta property="og:image:secure_url" content="https://hkroastdynasty.com/og-image.jpg" />
+
+        {/* Breadcrumb Structured Data */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(breadcrumbSchema),
+          }}
+        />
+
+        {/* Open Graph */}
+        <meta property="og:image" content={`${SITE_URL}/og-image.jpg`} />
+        <meta
+          property="og:image:secure_url"
+          content={`${SITE_URL}/og-image.jpg`}
+        />
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="HK Roast Dynasty Philippines" />
-        
-        {/* Twitter Card Image */}
-        <meta name="twitter:image" content="https://hkroastdynasty.com/og-image.jpg" />
-        <meta name="twitter:image:alt" content="HK Roast Dynasty" />
-        
-        {/* Preconnect to external domains for performance */}
+        <meta
+          property="og:image:alt"
+          content="HK Roast Dynasty Chinese Restaurant"
+        />
+
+        {/* Twitter Card */}
+        <meta name="twitter:image" content={`${SITE_URL}/og-image.jpg`} />
+
+        {/* Performance Optimization */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href="https://www.google-analytics.com" />
-        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-        
-        {/* Preload critical assets */}
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+
+        {/* Preload Hero Image */}
         <link rel="preload" as="image" href="/hero-image.jpg" />
-        
-        {/* Geographic meta tags - Multiple locations */}
-        <meta name="geo.region" content="PH-40;PH-41;PH-00;PH-21" />
-        <meta name="geo.placename" content="Santa Rosa, Laguna; Calamba, Laguna; Las Piñas, Metro Manila; Lipa City, Batangas; Dasmariñas, Cavite" />
-        <meta name="geo.position" content="14.2691;121.1139" />
-        <meta name="ICBM" content="14.2691, 121.1139" />
-        
-        {/* Additional meta tags */}
+
+        {/* Additional Meta Tags */}
         <meta name="format-detection" content="telephone=yes" />
         <meta name="language" content="English" />
-        <meta name="revisit-after" content="7 days" />
-        <meta name="distribution" content="global" />
         <meta name="rating" content="general" />
-        <meta name="target" content="all" />
         <meta name="HandheldFriendly" content="True" />
         <meta name="MobileOptimized" content="320" />
-        
+
         {/* Canonical URL */}
-        <link rel="canonical" href="https://hkroastdynasty.com" />
-        
+        <link rel="canonical" href={SITE_URL} />
+
         {/* Sitemap */}
-        <link rel="sitemap" type="application/xml" href="https://hkroastdynasty.com/sitemap.xml" />
-        
-        {/* Alternative languages */}
-        <link rel="alternate" hrefLang="en-ph" href="https://hkroastdynasty.com" />
-        <link rel="alternate" hrefLang="en" href="https://hkroastdynasty.com/en" />
-        <link rel="alternate" hrefLang="x-default" href="https://hkroastdynasty.com" />
+        <link
+          rel="sitemap"
+          type="application/xml"
+          href={`${SITE_URL}/sitemap.xml`}
+        />
       </head>
+
       <body>
         <ServiceWorkerProvider />
         <ClientLayout>{children}</ClientLayout>
       </body>
     </html>
-  )
+  );
 }
